@@ -1,5 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Caacupe+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 body {
   padding: 0;
   margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  background-color: black;
+}
+nav {
+  position: fixed;
+  top: 2vh;
+  left: 14vw;
+  width: 60vw;
+  height: 6vh;
+  display: flex;
+  align-items: center;
+  background-color: #444340c1;
+  border-radius: 999px;
+  margin-left: 4vw;
+}
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  list-style: none;
+  padding-left: 4vw;
+  padding-right: 4vw;
+}
+nav li {
+  list-style: none;
+}
+nav ul li a {
   text-decoration: none;
+  color: rgb(249, 247, 247);
+  font-size: 1.1rem;
+  display: flex;
+  font-weight: 600;
+  align-items: center;
+}
+.page-acceuil-image {
+  width: 100%;
+  height: 100vh;
+  background-image: url(./digger-2026-xo-1366x768.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+nav ul li a:hover {
+  transition: 0.4s;
+  color: rgb(105, 101, 101);
+}
+.page-acceuil-text-dune {
+  display: flex;
+  flex-direction: column;
+  height: 50vh;
+  width: 35vw;
+  margin-left: 2vw;
+  padding-top: 15vh;
+  gap: 10px;
+}
+.page-acceuil-text-dune h1 {
+  color: rgba(255, 255, 255, 0.714);
+  font-size: 5rem;
+  margin-bottom: 0;
+  letter-spacing: 0.1em;
+  margin-left: 0;
+  padding-left: 0;
+}
+.page-acceuil-text-dune button {
+  width: 22vh;
+  height: 8vh;
+  border-radius: 16px;
+  margin-left: 0;
+  border: none;
+  background-color: #eeece792;
+  cursor: pointer;
+}
+.page-acceuil-text-dune button:hover {
+  transition: 0.5s;
+  height: 10vh;
+  width: 25vw;
+}
+.page-acceuil-text-dune button a {
+  font-size: large;
+  font-weight: 600;
+  text-decoration: none;
+  color: whitesmoke;
 }
