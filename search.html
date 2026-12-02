@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recherche de film</title>
+    <link rel="stylesheet" href="./search.css" />
+    <script
+      src="https://kit.fontawesome.com/eb914efcb1.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="./js/search.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <a href="./index.html" class="logo-cinema">
+              <i class="fa-solid fa-camera"></i>Le Cinema de Quartier</a
+            >
+          </li>
+          <li><a href="./index.html">Acceuil</a></li>
+          <li><a href="./search.html">Rechercher un film</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Rechercher un film</h1>
+      <div class="barre-recherche">
+        <label for="champ-recherche">Titre du film en anglais</label>
+        <input
+          type="search"
+          placeholder="exemple the hunt "
+          id="champ-recherche"
+        />
+        <p id="message-recherche" role="status" aria-live="polite"></p>
+      </div>
+      <section class="resultats-recherche" aria-labelledby="titre-resultas">
+        <h2 id="titre-resultas">Résultats</h2>
+        <div id="resultats-films" aria-live="polite"></div>
+        <button id="charger-plus-recherche" type="button" hidden>
+          Charger plus de résultats
+        </button>
+      </section>
+    </main>
+    <footer class="page-footer">
+      <div class="page-acceuil-footer">
+        <a class="footer-logo" href="./index.html">le cinéma de Quartier</a>
+        <div class="footer-liens">
+          <a href="./index.html">Acceuil</a>
+          <a href="./search.html">Rechercher un film</a>
+        </div>
+        <p>© 2026 Le Cinéma de Quartier</p>
+      </div>
+    </footer>
+  </body>
+</html>

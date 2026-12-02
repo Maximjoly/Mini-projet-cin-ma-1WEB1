@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cinema Accueil</title>
     <link rel="stylesheet" href="./index.css" />
-    <script src="./index.js" defer></script>
+    <script type="module" src="./js/home.js"></script>
     <script
       src="https://kit.fontawesome.com/eb914efcb1.js"
       crossorigin="anonymous"
@@ -31,15 +31,30 @@
           montre pour sauver l’humanité. Mais la catastrophe qu’il a lui-même
           déclenchée menace de tout détruire.
         </p>
-        <button><a href="">Plus de détaille</a></button>
+        <a href="">Plus de détaille</a>
       </div>
     </header>
     <main>
-      <section class="page-acceuil-film-tendance">
-        <h2>Film tendance</h2>
-        <div class="page-acceuil-list-film-tendance"></div>
+      <section class="page-acceuil-film-nouveautés">
+        <h2 class="titre-section-film">Les nouveautés ></h2>
+        <div class="page-acceuil-list-film-nouveautés-api"></div>
+        <button type="button" id="charger-plus-nouveautes">charger plus</button>
+      </section>
+      <section class="page-acceuil-film-classique">
+        <h2 class="titre-section-film">Les classiques à revoir ></h2>
+        <div class="page-acceuil-list-film-classique-api"></div>
+        <button type="button" id="charger-plus-classiques">charger plus</button>
       </section>
     </main>
-    <footer></footer>
+    <footer class="page-footer">
+      <div class="page-acceuil-footer">
+        <a class="footer-logo" href="./index.html">le cinéma de Quartier</a>
+        <div class="footer-liens">
+          <a href="./index.html">Acceuil</a>
+          <a href="./search.html">Rechercher un film</a>
+        </div>
+        <p>© 2026 Le Cinéma de Quartier</p>
+      </div>
+    </footer>
   </body>
 </html>
