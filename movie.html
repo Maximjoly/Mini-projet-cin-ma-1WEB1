@@ -3,7 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
+    <title>movie</title>
+    <link rel="stylesheet" href="./movie.css" />
+    <script type="module" src="./js/movie.js"></script>
+    <script
+      src="https://kit.fontawesome.com/eb914efcb1.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <a href="./index.html" class="logo-cinema">
+              <i class="fa-solid fa-camera"></i>Le Cinema de Quartier</a
+            >
+          </li>
+          <li><a href="./index.html">Acceuil</a></li>
+          <li><a href="./search.html">Rechercher un film</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page-details-film">
+      <article class="details-film">
+        <img id="film-poster" alt="" hidden />
+        <div class="infos-film">
+          <h1 id="film-titre">Chargement du film...</h1>
+          <p id="film-resume"></p>
+          <p>
+            <strong>Genre :</strong>
+            <span id="film-genre"></span>
+          </p>
+          <p>
+            <strong>Acteurs :</strong>
+            <span id="film-acteurs"></span>
+          </p>
+          <p>
+            <strong>Notes :</strong>
+            <span id="film-notes"></span>
+          </p>
+          <p>
+            <strong>Sortie DVD :</strong>
+            <span id="film-dvd"></span>
+          </p>
+        </div>
+      </article>
+    </main>
+    <footer class="page-footer">
+      <div class="page-acceuil-footer">
+        <a class="footer-logo" href="./index.html">le cinéma de Quartier</a>
+        <div class="footer-liens">
+          <a href="./index.html">Acceuil</a>
+          <a href="./search.html">Rechercher un film</a>
+        </div>
+        <p>© 2026 Le Cinéma de Quartier</p>
+      </div>
+    </footer>
+  </body>
 </html>
