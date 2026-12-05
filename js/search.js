@@ -108,6 +108,7 @@ function afficherResultats(films, ajouter = false) {
     const lienDetails = document.createElement("a");
     lienDetails.href = urlDetails;
     lienDetails.textContent = "Voir les détails";
+    lienDetails.classList.add("lien-details-film");
 
     carte.append(titre, lienDetails);
     listeResultats.append(carte);

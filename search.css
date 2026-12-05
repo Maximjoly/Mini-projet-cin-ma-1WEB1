@@ -114,7 +114,29 @@ main h1 {
   width: 220px;
   box-sizing: border-box;
 }
+.lien-details-film {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background-color: #29201c;
+  color: white;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition:
+    background-color 0.3s,
+    transform 0.3s;
+}
 
+.lien-details-film:hover {
+  background-color: #4a1d10;
+  transform: translateY(-2px);
+}
+
+.lien-details-film:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
 #resultats-films .film-carte > a:first-child {
   display: block;
 }
@@ -139,6 +161,7 @@ main h1 {
 }
 #charger-plus-recherche:not([hidden]) {
   display: block;
+  margin-top: 5vh;
   margin: 32 px auto 0;
   padding: 12px 20px;
   border: none;
