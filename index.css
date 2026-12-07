@@ -152,7 +152,7 @@ main {
 .page-acceuil-list-film-classique-api {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
-  gap: 5vw;
+  gap: 3vw;
   justify-content: center;
   place-items: center;
 }
