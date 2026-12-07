@@ -53,35 +53,30 @@ async function chargerFilms(titres, listeFilms) {
     }
   }
 }
-
 const titresNouveautes = [
   "Focker In-Law",
   "Dune : Part Three",
   "Avengers: Doomsday",
   "I Play Rocky",
 ];
-
 const titresClassiques = [
   "2001: A Space Odyssey",
   "12 Angry Men",
   "Barry Lyndon",
   "Paths of Glory",
 ];
-
 const autreNouveautes = [
   "the Super Mario Galaxy Movie",
   "Toy Story 5",
   "Disclosure Day",
   "Spider-Man : Brand New Day",
 ];
-
 const autresClassiques = [
   "The Matrix",
   "Jaws",
   "The Remains of the Day",
   "The Lord of the Rings",
 ];
-
 await chargerFilms(titresNouveautes, listeNouveautes);
 await chargerFilms(titresClassiques, listeClassiques);
 
